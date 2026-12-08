@@ -1,0 +1,8 @@
+name: Casa Verde
+country: ES
+language: es
+pickup_cutoff: "16:30"
+delivery_days: [mon, tue, wed, thu, fri, sat]
+notifications:
+  - email
+contact_team: operations@casa-verde.example
