@@ -1,0 +1,9 @@
+name: Tecno Lyon
+country: FR
+language: fr
+pickup_cutoff: "18:00"
+delivery_days: [mon, tue, wed, thu, fri]
+notifications:
+  - email
+  - whatsapp
+contact_team: supply@tecno-lyon.example
