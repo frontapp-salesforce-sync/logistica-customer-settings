@@ -1,0 +1,9 @@
+name: Moda Milano
+country: IT
+language: it
+pickup_cutoff: "17:00"
+delivery_days: [mon, tue, wed, thu, fri]
+notifications:
+  - email
+  - sms
+contact_team: logistics@moda-milano.example
